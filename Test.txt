@@ -1,6 +1,3 @@
 I am Master 
-Login Functionality
-Payment code
-Payment code
-Google Pay 
+Comment
 
